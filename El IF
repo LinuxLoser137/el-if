@@ -1,0 +1,112 @@
+"""
+*********************************************************
+****Assignment 2 Section 1
+*********************************************************
+"""
+
+"""
+*********************************************************
+****Assignment 2 Section 1
+*********************************************************
+"""
+
+# Section 1: Compare two whole numbers
+num1 = int(input("Enter first integer: "))
+num2 = int(input("Enter second integer: "))
+
+if num1 == num2:
+    print(f"{num1} == {num2}")
+
+if num1 != num2:
+    print(f"{num1} <> {num2}")
+
+if num1 < num2:
+    print(f"{num1} < {num2}")
+
+if num1 > num2:
+    print(f"{num1} > {num2}")
+
+if num1 <= num2:
+    print(f"{num1} <= {num2}")
+
+if num1 >= num2:
+    print(f"{num1} >= {num2}")
+
+"""
+*********************************************************
+****Assignment 2 Section 2
+*********************************************************
+"""
+
+# Request a grade
+grade = int(input("Enter grade and determine whether you passed: "))
+
+if grade >= 60:
+    print("Congratulations, you passed.")
+else:
+    print("Sorry, you failed.")
+
+
+"""
+*********************************************************
+****Assignment 2 Section 3
+*********************************************************
+"""
+
+# Request a month number
+month = int(input("Enter the number of the month: "))
+
+if month == 1:
+    print("The month is January.")
+elif month == 2:
+    print("The month is February.")
+elif month == 3:
+    print("The month is March.")
+elif month == 4:
+    print("The month is April.")
+elif month == 5:
+    print("The month is May.")
+elif month == 6:
+    print("The month is June.")
+elif month == 7:
+    print("The month is July.")
+elif month == 8:
+    print("The month is August.")
+elif month == 9:
+    print("The month is September.")
+elif month == 10:
+    print("The month is October.")
+elif month == 11:
+    print("The month is November.")
+elif month == 12:
+    print("The month is December.")
+else:
+    print("Error: Invalid month number.")
+
+
+"""
+*********************************************************
+****Assignment 2 Section 4
+*********************************************************
+"""
+
+# Request a day number
+day = int(input("Enter the number of the day of the week: "))
+
+match day:
+    case 1:
+        print("Sunday")
+    case 2:
+        print("Monday")
+    case 3:
+        print("Tuesday")
+    case 4:
+        print("Wednesday")
+    case 5:
+        print("Thursday")
+    case 6:
+        print("Friday")
+    case 7:
+        print("Saturday")
+    case _:
+        print("Error: Invalid day number.")
